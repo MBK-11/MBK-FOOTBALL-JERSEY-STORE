@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBK Football Jersey Store</title>
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background: linear-gradient(to bottom, black, #660000, black); color: white; }
+  header { display:flex; justify-content: space-between; align-items:center; padding: 15px 30px; background: rgba(0,0,0,0.7); position: sticky; top:0; z-index: 1000; }
+  header h1 { color: red; font-size: 24px; }
+  header button { background: red; color:white; border:none; padding:8px 15px; border-radius: 20px; cursor:pointer; transition:0.3s; margin-left:10px; }
+  header button:hover { background:#cc0000; }
+  .hero { text-align:center; padding:50px 20px; }
+  .hero h2 { font-size:36px; color:red; margin-bottom:10px; }
+  .hero p { color:#ccc; max-width:600px; margin:auto; }
+  .jerseys { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:20px; padding:20px; }
+  .jersey { background:#111; padding:20px; border-radius:20px; text-align:center; transition: transform 0.3s; }
+  .jersey:hover { transform: scale(1.05); }
+  .jersey img { width:100px; height:100px; margin-bottom:10px; }
+  .jersey h3 { margin:5px 0; }
+  .jersey p { margin:2px 0; color:#aaa; }
+  .jersey button { margin-top:10px; }
+  footer { text-align:center; padding:15px; border-top:1px solid #660000; color:#aaa; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>MBK Football Jersey Store</h1>
+  <div>
+    <button>Shop Now</button>
+    <button>Contact</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Feel the Passion. Wear the Legacy.</h2>
+  <p>Explore the finest football jerseys of top clubs around the world. Designed for fans who live and breathe the game.</p>
+</section>
+
+<section class="jerseys">
+  <div class="jersey">
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid">
+    <h3>Real Madrid Home Kit</h3>
+    <p>Real Madrid</p>
+    <p>$59</p>
+    <button>Buy Now</button>
+  </div>
+  <div class="jersey">
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="Barcelona">
+    <h3>FC Barcelona Home Kit</h3>
+    <p>Barcelona</p>
+    <p>$55</p>
+    <button>Buy Now</button>
+  </div>
+  <div class="jersey">
+    <img src="https://upload.wikimedia.org/wikipedia/en/d/d0/Logo_of_AC_Milan.svg" alt="AC Milan">
+    <h3>AC Milan Home Kit</h3>
+    <p>AC Milan</p>
+    <p>$60</p>
+    <button>Buy Now</button>
+  </div>
+  <div class="jersey">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg" alt="PSG">
+    <h3>PSG Home Kit</h3>
+    <p>Paris SG</p>
+    <p>$57</p>
+    <button>Buy Now</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 MBK Football Jersey Store. All rights reserved.
+</footer>
+
+</body>
+</html>
